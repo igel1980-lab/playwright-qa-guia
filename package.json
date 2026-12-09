@@ -1,0 +1,20 @@
+{
+  "name": "playwright-entrevista",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "node --test tests/content.test.js && playwright test",
+    "serve": "serve -l 4173 -n ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "serve": "^14.2.8"
+  },
+  "private": true
+}

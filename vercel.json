@@ -1,0 +1,6 @@
+{
+  "installCommand": "echo sin dependencias",
+  "buildCommand": "echo sin build",
+  "outputDirectory": ".",
+  "cleanUrls": true
+}
